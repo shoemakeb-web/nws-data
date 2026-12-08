@@ -2,11 +2,11 @@
   "schema_version": 1,
   "ok": true,
   "source_url": "https://publicdashboards.dl.usda.gov/t/MRP_PUB/views/NewWorldScrewwormPublicReporting_17805168329840/ExportToCSV.csv",
-  "last_attempt_utc": "2026-12-07T04:29:29.520744Z",
-  "last_successful_fetch_utc": "2026-12-07T04:29:29.520744Z",
+  "last_attempt_utc": "2026-12-08T08:29:53.726451Z",
+  "last_successful_fetch_utc": "2026-12-08T08:29:53.726451Z",
   "row_count": 231,
   "latest_case_date": "2026-12-05",
-  "csv_sha256": "b84d6763f56cf359b0e33361a1c5cebc77a310f3977a5b4324df3b1c6baf07c9",
+  "csv_sha256": "5e23b459ea2215d204a3f7239f6ec66fc3b313a49c818c56e58d9ab23218e894",
   "source_publication_time_verified": false,
   "error": null
 }
