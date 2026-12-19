@@ -2,7 +2,7 @@
   "schema_version": 1,
   "ok": false,
   "source_url": "https://publicdashboards.dl.usda.gov/t/MRP_PUB/views/NewWorldScrewwormPublicReporting_17805168329840/ExportToCSV.csv",
-  "last_attempt_utc": "2026-12-18T05:46:11.666549Z",
+  "last_attempt_utc": "2026-12-19T02:30:50.757351Z",
   "last_successful_fetch_utc": "2026-12-12T12:26:00.464858Z",
   "row_count": 251,
   "latest_case_date": "2026-12-11",
